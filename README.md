@@ -1,4 +1,4 @@
-# Hi, I'm Rakhul Shomarizki
+# Hi, I'm Rakhul 
 
 I like building things, breaking things (sometimes by accident), and figuring out how they work. One day it's a web app, the next it's an automation or just a random idea I wanted to try.
 

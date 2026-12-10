@@ -6,10 +6,10 @@ Lately, I've been tinkering with new tools and different ways to build software.
 
 ### Stack
 
-```
-lang       go · typescript · javascript · python · php
-backend    nestjs · express · gin · fiber
-frontend   next.js · react · htmx · vite
-data       postgres · mysql · mongodb · redis · sqlite
-tools      docker · git · playwright · vitest
-```
+<pre>
+lang       <img src="icons/go.svg" height="12" alt=""> go · <img src="icons/typescript.svg" height="12" alt=""> typescript · <img src="icons/javascript.svg" height="12" alt=""> javascript · <img src="icons/python.svg" height="12" alt=""> python · <img src="icons/php.svg" height="12" alt=""> php
+backend    <img src="icons/nestjs.svg" height="12" alt=""> nestjs · <img src="icons/express.svg" height="12" alt=""> express · <img src="icons/gin.svg" height="12" alt=""> gin · <img src="icons/fiber.svg" height="12" alt=""> fiber
+frontend   <img src="icons/nextdotjs.svg" height="12" alt=""> next.js · <img src="icons/react.svg" height="12" alt=""> react · <img src="icons/htmx.svg" height="12" alt=""> htmx · <img src="icons/vite.svg" height="12" alt=""> vite
+data       <img src="icons/postgresql.svg" height="12" alt=""> postgres · <img src="icons/mysql.svg" height="12" alt=""> mysql · <img src="icons/mongodb.svg" height="12" alt=""> mongodb · <img src="icons/redis.svg" height="12" alt=""> redis · <img src="icons/sqlite.svg" height="12" alt=""> sqlite
+tools      <img src="icons/docker.svg" height="12" alt=""> docker · <img src="icons/git.svg" height="12" alt=""> git · <img src="icons/playwright.svg" height="12" alt=""> playwright · <img src="icons/vitest.svg" height="12" alt=""> vitest
+</pre>

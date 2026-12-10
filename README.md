@@ -8,6 +8,6 @@ Lately, I've been tinkering with new tools and different ways to build software.
 
 - **Languages:** Go, TypeScript, JavaScript, Python, PHP
 - **Backend:** NestJS, Express, Gin, Fiber, GORM
-- **Frontend:** Next.js, React, Ant Design, Tailwind CSS, GSAP, Vite
+- **Frontend:** Next.js, React, htmx, Vite
 - **Data:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
 - **Tooling:** Docker, Git, Playwright, Vitest

@@ -6,10 +6,8 @@ Lately, I've been tinkering with new tools and different ways to build software.
 
 ### Stack
 
-- **Languages:** Go, TypeScript, JavaScript, Python, PHP, Lua(u), Bash
-- **Backend:** NestJS, Express, Gin, Fiber, Laravel, Prisma, GORM
+- **Languages:** Go, TypeScript, JavaScript, Python, PHP
+- **Backend:** NestJS, Express, Gin, Fiber, GORM
 - **Frontend:** Next.js, React, Ant Design, Tailwind CSS, GSAP, Vite
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis, SQLite, S3
-- **Testing:** Vitest, Playwright
-- **Tooling:** Docker, Turborepo, pnpm, Git
-- **Desk:** Arch (CachyOS), niri, Noctalia
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
+- **Tooling:** Docker, Git, Playwright, Vitest

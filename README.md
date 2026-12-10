@@ -6,8 +6,17 @@ Lately, I've been tinkering with new tools and different ways to build software.
 
 ### Stack
 
-- **Languages:** Go, TypeScript, JavaScript, Python, PHP
-- **Backend:** NestJS, Express, Gin, Fiber, GORM
-- **Frontend:** Next.js, React, htmx, Vite
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
-- **Tooling:** Docker, Git, Playwright, Vitest
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=go,ts,js,py,php&theme=dark" alt="Go, TypeScript, JavaScript, Python, PHP">
+
+**Backend** · also Gin, Fiber, GORM<br>
+<img src="https://skillicons.dev/icons?i=nestjs,express&theme=dark" alt="NestJS, Express">
+
+**Frontend**<br>
+<img src="https://skillicons.dev/icons?i=nextjs,react,htmx,vite&theme=dark" alt="Next.js, React, htmx, Vite">
+
+**Data**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite">
+
+**Tooling** · also Playwright<br>
+<img src="https://skillicons.dev/icons?i=docker,git,vitest&theme=dark" alt="Docker, Git, Vitest">
